@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>Your Name - Portfolio</title>
+    <meta name="description" content="Professional portfolio showcasing web development projects and skills">
+    <meta name="keywords" content="web developer, portfolio, frontend, projects">
+    <meta name="author" content="Your Name">
+    
+    <!-- Social Media Meta Tags -->
+    <meta property="og:title" content="Your Name - Portfolio">
+    <meta property="og:description" content="Professional portfolio showcasing web development projects and skills">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yourdomain.com">
+    <meta property="og:image" content="https://yourdomain.com/og-image.jpg">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Your Name - Portfolio">
+    <meta name="twitter:description" content="Professional portfolio showcasing web development projects and skills">
+    
+    <!-- Favicon Placeholder -->
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👨‍💻</text></svg>">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            50: '#faf5ff',
+                            100: '#f3e8ff',
+                            200: '#e9d5ff',
+                            300: '#d8b4fe',
+                            400: '#c084fc',
+                            500: '#a855f7',
+                            600: '#9333ea',
+                            700: '#7c3aed',
+                            800: '#6b21a8',
+                            900: '#581c87',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gray-50 text-gray-900 font-sans">
+    <!-- Sticky Header -->
+    <header class="fixed top-0 left-0 right-0 bg-white/95 backdrop-blur-sm border-b border-gray-200 z-50" id="header">
+        <nav class="container mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <div class="text-2xl font-bold text-primary-600">
+                    <a href="#home" class="hover:text-primary-700 transition-colors">Sodullayev Javoxir </a>
+                </div>
+                <ul class="hidden md:flex space-x-8" id="nav-menu">
+                    <li><a href="#home" class="nav-link text-gray-700 hover:text-primary-600 transition-colors font-medium">Home</a></li>
+                    <li><a href="#about" class="nav-link text-gray-700 hover:text-primary-600 transition-colors font-medium">About</a></li>
+                    <li><a href="#projects" class="nav-link text-gray-700 hover:text-primary-600 transition-colors font-medium">Projects</a></li>
+                    <li><a href="#process" class="nav-link text-gray-700 hover:text-primary-600 transition-colors font-medium">Process</a></li>
+                    <li><a href="#contact" class="nav-link text-gray-700 hover:text-primary-600 transition-colors font-medium">Contact</a></li>
+                </ul>
+                <!-- Mobile Menu (Hidden by default) -->
+                <ul class="hidden md:hidden absolute top-full left-0 right-0 bg-white shadow-lg p-4 space-y-4 border-t border-gray-200" id="mobile-menu">
+                    <li><a href="#home" class="nav-link block text-gray-700 hover:text-primary-600 transition-colors font-medium py-2">Home</a></li>
+                    <li><a href="#about" class="nav-link block text-gray-700 hover:text-primary-600 transition-colors font-medium py-2">About</a></li>
+                    <li><a href="#projects" class="nav-link block text-gray-700 hover:text-primary-600 transition-colors font-medium py-2">Projects</a></li>
+                    <li><a href="#process" class="nav-link block text-gray-700 hover:text-primary-600 transition-colors font-medium py-2">Process</a></li>
+                    <li><a href="#contact" class="nav-link block text-gray-700 hover:text-primary-600 transition-colors font-medium py-2">Contact</a></li>
+                </ul>
+                <div class="md:hidden" id="nav-toggle">
+                    <div class="w-6 h-6 flex flex-col justify-center items-center space-y-1">
+                        <span class="w-6 h-0.5 bg-gray-600 transition-all"></span>
+                        <span class="w-6 h-0.5 bg-gray-600 transition-all"></span>
+                        <span class="w-6 h-0.5 bg-gray-600 transition-all"></span>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="pt-20">
+        <!-- Hero Section -->
+        <section id="home" class="min-h-screen flex items-center justify-center bg-gradient-to-br from-primary-50 via-white to-primary-50">
+            <div class="container mx-auto px-4 text-center">
+                <div class="max-w-4xl mx-auto">
+                    <h1 class="text-5xl md:text-7xl font-bold text-gray-900 mb-6">
+                        Hi, I'm <span class="text-primary-600 bg-gradient-to-r from-primary-600 to-purple-600 bg-clip-text text-transparent">Sodullayev Javoxir </span>
+                    </h1>
+                    <p class="text-2xl md:text-3xl text-gray-600 mb-6">Veb dasturchi va dizayner</p>
+                    <p class="text-lg md:text-xl text-gray-600 mb-12 max-w-2xl mx-auto">
+                        Men farq qiladigan chiroyli, funktsional va foydalanuvchilarga qulay veb-tajribalarni yarataman.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                        <a href="#projects" class="btn-primary px-8 py-4 text-lg font-semibold rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300">
+                            Mening ishimni ko'ring
+                        </a>
+                        <a href="#contact" class="btn-secondary px-8 py-4 text-lg font-semibold rounded-lg border-2 border-primary-600 text-primary-600 hover:bg-primary-600 hover:text-white transition-all duration-300">
+                            Get In Touch
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-20 bg-white">
+            <div class="container mx-auto px-4">
+                <h2 class="section-title text-4xl md:text-5xl font-bold text-center text-gray-900 mb-16 reveal">
+                    About Me
+                </h2>
+                <div class="max-w-4xl mx-auto">
+                    <div class="text-center">
+                        <p class="text-lg md:text-xl text-gray-600 mb-6 leading-relaxed">
+                            <!-- TODO: Replace with your actual bio -->
+                            Men toza, samarali va chiroyli kod yaratishni yaxshi ko'radigan ishtiyoqli veb-dasturchiman. Zamonaviy veb-texnologiyalar bo'yicha tajribaga ega bo'lgan holda, men ajoyib foydalanuvchi tajribasini ta'minlaydigan sezgir veb-saytlar va veb-ilovalarni yaratishga e'tibor qarataman.
+                        </p>
+                        <p class="text-lg md:text-xl text-gray-600 mb-12 leading-relaxed">
+                            Men kodlash bilan shug‘ullanmasam, siz meni yangi texnologiyalarni o‘rganayotganimni, ochiq manbali loyihalarga hissa qo‘shayotganimni yoki ishlab chiquvchilar hamjamiyatiga bilim almashayotganimni topishingiz mumkin.
+                        </p>
+                        <div class="skills">
+                            <h3 class="text-2xl font-semibold text-gray-900 mb-6">Ko'nikmalar va texnologiyalar</h3>
+                            <div class="flex flex-wrap justify-center gap-3">
+                                <!-- TODO: Add your actual skills -->
+                                <span class="skill-tag px-4 py-2 bg-primary-100 text-primary-700 rounded-full font-medium hover:bg-primary-200 transition-colors">HTML5</span>
+                                <span class="skill-tag px-4 py-2 bg-primary-100 text-primary-700 rounded-full font-medium hover:bg-primary-200 transition-colors">CSS3</span>
+                                <span class="skill-tag px-4 py-2 bg-primary-100 text-primary-700 rounded-full font-medium hover:bg-primary-200 transition-colors">JavaScript</span>
+                                <span class="skill-tag px-4 py-2 bg-primary-100 text-primary-700 rounded-full font-medium hover:bg-primary-200 transition-colors">React</span>
+                                <span class="skill-tag px-4 py-2 bg-primary-100 text-primary-700 rounded-full font-medium hover:bg-primary-200 transition-colors">Node.js</span>
+                                <span class="skill-tag px-4 py-2 bg-primary-100 text-primary-700 rounded-full font-medium hover:bg-primary-200 transition-colors">Python</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="py-20 bg-gray-50">
+            <div class="container mx-auto px-4">
+                <h2 class="section-title text-4xl md:text-5xl font-bold text-center text-gray-900 mb-16 reveal">
+                    Mening ishlarim
+                </h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8 max-w-6xl mx-auto">
+                    <!-- Project Card 1 -->
+                    <article class="project-card bg-white rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 overflow-hidden reveal">
+                        <div class="project-image h-48 bg-gradient-to-br from-primary-100 to-purple-100 flex items-center justify-center">
+                            <!-- TODO: Replace with actual project image -->
+                            <div class="text-2xl font-bold text-primary-600">E-Commerce Platform</div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="project-title text-xl font-bold text-gray-900 mb-3">E-Commerce Platform</h3>
+                            <p class="project-description text-gray-600 mb-4 leading-relaxed">
+                                A full-stack e-commerce solution with user authentication, product management, and payment integration.
+                            </p>
+                            <div class="project-tech flex flex-wrap gap-2 mb-4">
+                                <span class="tech-tag px-3 py-1 bg-gray-100 text-gray-700 rounded-full text-sm font-medium">React</span>
+                                <span class="tech-tag px-3 py-1 bg-gray-100 text-gray-700 rounded-full text-sm font-medium">Node.js</span>
+                                <span class="tech-tag px-3 py-1 bg-gray-100 text-gray-700 rounded-full text-sm font-medium">MongoDB</span>
+                            </div>
+                            <div class="project-links flex gap-3">
+                                <a href="#" class="project-link px-4 py-2 bg-primary-600 text-white rounded-lg hover:bg-primary-700 transition-colors font-medium" target="_blank" rel="noopener noreferrer">Live Demo</a>
+                                <a href="#" class="project-link px-4 py-2 border border-gray-300 text-gray-700 rounded-lg hover:bg-gray-50 transition-colors font-medium" target="_blank" rel="noopener noreferrer">GitHub</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project Card 2 -->
+                    <article class="project-card bg-white rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 overflow-hidden reveal">
+                        <div class="project-image h-48 bg-gradient-to-br from-blue-100 to-cyan-100 flex items-center justify-center">
+                            <div class="text-2xl font-bold text-blue-600">Task Management App</div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="project-title text-xl font-bold text-gray-900 mb-3">Task Management App</h3>
+                            <p class="project-description text-gray-600 mb-4 leading-relaxed">
+                                A collaborative task management application with real-time updates and team collaboration features.
+                            </p>
+                            <div class="project-tech flex flex-wrap gap-2 mb-4">
+                                <span class="tech-tag px-3 py-1 bg-gray-100 text-gray-700 rounded-full text-sm font-medium">Vue.js</span>
+                                <span class="tech-tag px-3 py-1 bg-gray-100 text-gray-700 rounded-full text-sm font-medium">Firebase</span>
+                                <span class="tech-tag px-3 py-1 bg-gray-100 text-gray-700 rounded-full text-sm font-medium">Tailwind CSS</span>
+                            </div>
+                            <div class="project-links flex gap-3">
+                                <a href="#" class="project-link px-4 py-2 bg-primary-600 text-white rounded-lg hover:bg-primary-700 transition-colors font-medium" target="_blank" rel="noopener noreferrer">Live Demo</a>
+                                <a href="#" class="project-link px-4 py-2 border border-gray-300 text-gray-700 rounded-lg hover:bg-gray-50 transition-colors font-medium" target="_blank" rel="noopener noreferrer">GitHub</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project Card 3 -->
+                    <article class="project-card bg-white rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 overflow-hidden reveal">
+                        <div class="project-image h-48 bg-gradient-to-br from-green-100 to-emerald-100 flex items-center justify-center">
+                            <div class="text-2xl font-bold text-green-600">Weather Dashboard</div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="project-title text-xl font-bold text-gray-900 mb-3">Weather Dashboard</h3>
+                            <p class="project-description text-gray-600 mb-4 leading-relaxed">
+                                A weather application with location-based forecasts, interactive maps, and historical data visualization.
+                            </p>
+                            <div class="project-tech flex flex-wrap gap-2 mb-4">
+                                <span class="tech-tag px-3 py-1 bg-gray-100 text-gray-700 rounded-full text-sm font-medium">JavaScript</span>
+                                <span class="tech-tag px-3 py-1 bg-gray-100 text-gray-700 rounded-full text-sm font-medium">Weather API</span>
+                                <span class="tech-tag px-3 py-1 bg-gray-100 text-gray-700 rounded-full text-sm font-medium">Chart.js</span>
+                            </div>
+                            <div class="project-links flex gap-3">
+                                <a href="#" class="project-link px-4 py-2 bg-primary-600 text-white rounded-lg hover:bg-primary-700 transition-colors font-medium" target="_blank" rel="noopener noreferrer">Live Demo</a>
+                                <a href="#" class="project-link px-4 py-2 border border-gray-300 text-gray-700 rounded-lg hover:bg-gray-50 transition-colors font-medium" target="_blank" rel="noopener noreferrer">GitHub</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project Card 4 -->
+                    <article class="project-card bg-white rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 overflow-hidden reveal">
+                        <div class="project-image h-48 bg-gradient-to-br from-orange-100 to-red-100 flex items-center justify-center">
+                            <div class="text-2xl font-bold text-orange-600">Portfolio Website</div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="project-title text-xl font-bold text-gray-900 mb-3">Portfolio Website</h3>
+                            <p class="project-description text-gray-600 mb-4 leading-relaxed">
+                                A responsive portfolio website built with modern CSS and vanilla JavaScript for optimal performance.
+                            </p>
+                            <div class="project-tech flex flex-wrap gap-2 mb-4">
+                                <span class="tech-tag px-3 py-1 bg-gray-100 text-gray-700 rounded-full text-sm font-medium">HTML5</span>
+                                <span class="tech-tag px-3 py-1 bg-gray-100 text-gray-700 rounded-full text-sm font-medium">CSS3</span>
+                                <span class="tech-tag px-3 py-1 bg-gray-100 text-gray-700 rounded-full text-sm font-medium">JavaScript</span>
+                            </div>
+                            <div class="project-links flex gap-3">
+                                <a href="#" class="project-link px-4 py-2 bg-primary-600 text-white rounded-lg hover:bg-primary-700 transition-colors font-medium" target="_blank" rel="noopener noreferrer">Live Demo</a>
+                                <a href="#" class="project-link px-4 py-2 border border-gray-300 text-gray-700 rounded-lg hover:bg-gray-50 transition-colors font-medium" target="_blank" rel="noopener noreferrer">GitHub</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Process Section -->
+        <section id="process" class="py-20 bg-white">
+            <div class="container mx-auto px-4">
+                <h2 class="section-title text-4xl md:text-5xl font-bold text-center text-gray-900 mb-16 reveal">
+                    My Process
+                </h2>
+                <div class="max-w-4xl mx-auto">
+                    <div class="space-y-8">
+                                            <div class="timeline-item flex items-start space-x-6 reveal">
+                        <div class="timeline-marker flex-shrink-0 w-12 h-12 bg-primary-600 text-white rounded-full flex items-center justify-center font-bold text-lg">1</div>
+                        <div class="timeline-content">
+                            <h3 class="text-xl font-semibold text-gray-900 mb-2">Plan</h3>
+                            <p class="text-gray-600 leading-relaxed">Understanding requirements, defining goals, and creating a comprehensive project roadmap.</p>
+                        </div>
+                    </div>
+                        <div class="timeline-item flex items-start space-x-6 reveal">
+                            <div class="timeline-marker flex-shrink-0 w-12 h-12 bg-primary-600 text-white rounded-full flex items-center justify-center font-bold text-lg">2</div>
+                            <div class="timeline-content">
+                                <h3 class="text-xl font-semibold text-gray-900 mb-2">Design</h3>
+                                <p class="text-gray-600 leading-relaxed">Creating wireframes, mockups, and user experience flows that align with project objectives.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item flex items-start space-x-6 reveal">
+                            <div class="timeline-marker flex-shrink-0 w-12 h-12 bg-primary-600 text-white rounded-full flex items-center justify-center font-bold text-lg">3</div>
+                            <div class="timeline-content">
+                                <h3 class="text-xl font-semibold text-gray-900 mb-2">Build</h3>
+                                <p class="text-gray-600 leading-relaxed">Writing clean, efficient code using modern technologies and best practices.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item flex items-start space-x-6 reveal">
+                            <div class="timeline-marker flex-shrink-0 w-12 h-12 bg-primary-600 text-white rounded-full flex items-center justify-center font-bold text-lg">4</div>
+                            <div class="timeline-content">
+                                <h3 class="text-xl font-semibold text-gray-900 mb-2">Test</h3>
+                                <p class="text-gray-600 leading-relaxed">Rigorous testing across devices and browsers to ensure quality and functionality.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item flex items-start space-x-6 reveal">
+                            <div class="timeline-marker flex-shrink-0 w-12 h-12 bg-primary-600 text-white rounded-full flex items-center justify-center font-bold text-lg">5</div>
+                            <div class="timeline-content">
+                                <h3 class="text-xl font-semibold text-gray-900 mb-2">Deploy</h3>
+                                <p class="text-gray-600 leading-relaxed">Launching the project with proper monitoring and maintenance plans in place.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-20 bg-gray-50">
+            <div class="container mx-auto px-4">
+                <h2 class="section-title text-4xl md:text-5xl font-bold text-center text-gray-900 mb-16 reveal">
+                    Get In Touch
+                </h2>
+                <div class="max-w-2xl mx-auto text-center">
+                    <div class="contact-info">
+                        <p class="text-lg md:text-xl text-gray-600 mb-12 leading-relaxed">
+                            I'm always interested in hearing about new opportunities and exciting projects. Let's work together!
+                        </p>
+                        <div class="social-links grid grid-cols-2 md:grid-cols-4 gap-4">
+                            <!-- TODO: Replace with your actual social media links -->
+                            <a href="#" class="social-link group p-4 bg-white rounded-lg shadow-md hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                                <svg class="social-icon w-8 h-8 mx-auto mb-2 text-gray-600 group-hover:text-primary-600 transition-colors" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 4.624-5.479 4.72.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                                </svg>
+                                <span class="text-sm font-medium text-gray-700 group-hover:text-primary-600 transition-colors">GitHub</span>
+                            </a>
+                            <a href="https://www.instagram.com/your.sodullayev /" class="social-link group p-4 bg-white rounded-lg shadow-md hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                                <svg class="social-icon w-8 h-8 mx-auto mb-2 text-gray-600 group-hover:text-primary-600 transition-colors" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                                </svg>
+                                <span class="text-sm font-medium text-gray-700 group-hover:text-primary-600 transition-colors">Instagram</span>
+                            </a>
+                            <a href="#" class="social-link group p-4 bg-white rounded-lg shadow-md hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1" target="_blank" rel="noopener noreferrer" aria-label="Telegram">
+                                <svg class="social-icon w-8 h-8 mx-auto mb-2 text-gray-600 group-hover:text-primary-600 transition-colors" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.236-2.977 3.31-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+                                </svg>
+                                <span class="text-sm font-medium text-gray-700 group-hover:text-primary-600 transition-colors">Telegram</span>
+                            </a>
+                            <a href="mailto:your.email@example.com" class="social-link group p-4 bg-white rounded-lg shadow-md hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1" aria-label="Email">
+                                <svg class="social-icon w-8 h-8 mx-auto mb-2 text-gray-600 group-hover:text-primary-600 transition-colors" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M0 3v18h24V3H0zm21.518 2L12 12.713 2.482 5h19.036zM2 19V7.183l10 8.104 10-8.104V19H2z"/>
+                                </svg>
+                                <span class="text-sm font-medium text-gray-700 group-hover:text-primary-600 transition-colors">Email</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-4 text-center">
+            <div class="footer-content">
+                <p class="text-lg mb-2">&copy; 2024 Your Name. All rights reserved.</p>
+                <p class="text-gray-400">Built with ❤️ and lots of ☕</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top fixed bottom-8 right-8 w-12 h-12 bg-primary-600 text-white rounded-full shadow-lg hover:bg-primary-700 transition-all duration-300 transform hover:scale-110 opacity-0 invisible" id="back-to-top" aria-label="Back to top">
+        <svg class="w-6 h-6 mx-auto" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M7.41 15.41L12 10.83l4.59 4.58L18 14l-6-6-6 6z"/>
+        </svg>
+    </button>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
